@@ -8,7 +8,7 @@
   <a href="https://codeforces.com/profile/codev-aryan"><img src="https://img.shields.io/badge/Codeforces-Pupil-blue?logo=codeforces"/></a>
   <a href="https://www.codechef.com/users/codev_aryan"><img src="https://img.shields.io/badge/CodeChef-3★-brown?logo=codechef"/></a>
   <a href="https://www.hackerrank.com/profile/codev_aryan"><img src="https://img.shields.io/badge/HackerRank-5★-brightgreen?logo=hackerrank"/></a>
-  <a href="https://codev-aryan.xyz"><img src="https://img.shields.io/badge/Portfolio-codev--aryan.xyz-black?logo=vercel"/></a>
+  <a href="https://mehta-aryan.github.io/portfolio/"><img src="https://img.shields.io/badge/Portfolio-codev--aryan.xyz-black?logo=vercel"/></a>
 </p>
 
 ---
@@ -22,7 +22,7 @@
 - 🤖 AI/ML & Data Analytics: Familiar with classical ML pipelines, data cleaning, and model evaluation.
 - 🗄️ Databases: Solid understanding of relational database management and SQL querying
 - 🐧 Daily driver: **Arch Linux** (btw) + Windows 11 + Wsl(Ubuntu)
-- 📬 Reach me at `codev.aryan@gmail.com`
+- 📬 Reach me at `aryan.mehta.swe@gmail.com`
 - ⚡ Fun Facts:
   - ~125 WPM typing speed
   - 2.5x BW Deadlift
@@ -70,5 +70,5 @@
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=codev-aryan&theme=tokyonight&hide_border=true" width="48%"/>
+  <img src="https://streak-stats.demolab.com?user=mehta-aryan&theme=tokyonight&hide_border=true" width="48%"/>
 </p>
