@@ -1,31 +1,8 @@
-<h1 align="center">Hey, I'm Aryan Mehta 👋</h1>
-
 <p align="center">
-  <b>CS Undergrad @ JIIT Noida &nbsp;|&nbsp; Systems Programmer &nbsp;|&nbsp; Competitive Coder</b>
+  <a href="https://mehta-aryan.github.io/portfolio/">
+    <img src="terminal.svg" width="820" alt="aryan@arch neofetch — Aryan Mehta, 3rd Year CS Undergrad focusing on C++, systems, and backend engineering" />
+  </a>
 </p>
-
-<p align="center">
-  <a href="https://codeforces.com/profile/codev-aryan"><img src="https://img.shields.io/badge/Codeforces-Pupil-blue?logo=codeforces"/></a>
-  <a href="https://www.codechef.com/users/codev_aryan"><img src="https://img.shields.io/badge/CodeChef-3★-brown?logo=codechef"/></a>
-  <a href="https://www.hackerrank.com/profile/codev_aryan"><img src="https://img.shields.io/badge/HackerRank-5★-brightgreen?logo=hackerrank"/></a>
-  <a href="https://mehta-aryan.github.io/portfolio/"><img src="https://img.shields.io/badge/Portfolio-codev--aryan.xyz-black?logo=vercel"/></a>
-</p>
-
----
-
-## 🧑‍💻 About Me
-
-- 🎓 Third-year CS student at **Jaypee Institute of Information Technology, Noida**
-- 🧠 DSA & Problem Solving: 500+ problems solved across **LeetCode** and **CodingNinjas**
-- 🏆 Wins: 2nd Place — CodeClash 26.1 | 2× 1st Place — CodeClash ('25, '26) | 3rd Place — OSDHack '25
-- 🔧 Interested in systems — exploring Redis-like servers, Git internals, and database engines in C++
-- 🤖 AI/ML & Data Analytics: Familiar with classical ML pipelines, data cleaning, and model evaluation.
-- 🗄️ Databases: Solid understanding of relational database management and SQL querying
-- 🐧 Daily driver: **Arch Linux** (btw) + Windows 11 + Wsl(Ubuntu)
-- 📬 Reach me at `aryan.mehta.swe@gmail.com`
-- ⚡ Fun Facts:
-  - ~125 WPM typing speed
-  - 2.5x BW Deadlift
 
 ---
 

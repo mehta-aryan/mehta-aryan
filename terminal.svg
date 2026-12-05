@@ -1,0 +1,181 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 390" width="820" height="390">
+  <defs>
+    <style>
+      .mono {
+        font-family: 'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+        font-size: 14px;
+      }
+      .title {
+        font-family: 'JetBrains Mono', 'Fira Code', ui-monospace, monospace;
+        font-size: 12.5px;
+      }
+
+      /* Typing frames */
+      .s0 { opacity: 1; animation: hideFrame 0.01s linear 0.45s forwards; }
+      .s1 { opacity: 0; animation: flashFrame 0.095s linear 0.45s forwards; }
+      .s2 { opacity: 0; animation: flashFrame 0.095s linear 0.54s forwards; }
+      .s3 { opacity: 0; animation: flashFrame 0.095s linear 0.63s forwards; }
+      .s4 { opacity: 0; animation: flashFrame 0.095s linear 0.72s forwards; }
+      .s5 { opacity: 0; animation: flashFrame 0.095s linear 0.81s forwards; }
+      .s6 { opacity: 0; animation: flashFrame 0.095s linear 0.90s forwards; }
+      .s7 { opacity: 0; animation: flashFrame 0.095s linear 0.99s forwards; }
+      .s8 { opacity: 0; animation: flashFrame 0.175s linear 1.08s forwards; }
+      .cmd-final { opacity: 0; animation: showFrame 0.01s linear 1.25s forwards; }
+
+      /* Line-by-line neofetch output */
+      .row { opacity: 0; animation: showFrame 0.02s linear forwards; }
+      .r1  { animation-delay: 1.32s; }
+      .r2  { animation-delay: 1.36s; }
+      .r3  { animation-delay: 1.40s; }
+      .r4  { animation-delay: 1.44s; }
+      .r5  { animation-delay: 1.48s; }
+      .r6  { animation-delay: 1.52s; }
+      .r7  { animation-delay: 1.56s; }
+      .r8  { animation-delay: 1.60s; }
+      .r9  { animation-delay: 1.64s; }
+      .r10 { animation-delay: 1.68s; }
+      .r11 { animation-delay: 1.72s; }
+      .r12 { animation-delay: 1.76s; }
+      .r13 { animation-delay: 1.80s; }
+      .r14 { animation-delay: 1.84s; }
+      .r15 { animation-delay: 1.88s; }
+      .r16 { animation-delay: 1.92s; }
+      .r17 { animation-delay: 1.96s; }
+
+      /* Bottom prompt &amp; blinking cursor */
+      .end-prompt { opacity: 0; animation: showFrame 0.02s linear 2.05s forwards; }
+      .blink { animation: cursorBlink 1s steps(2, start) infinite; }
+
+      @keyframes flashFrame {
+        0%, 99% { opacity: 1; }
+        100%    { opacity: 0; }
+      }
+      @keyframes showFrame {
+        to { opacity: 1; }
+      }
+      @keyframes hideFrame {
+        to { opacity: 0; }
+      }
+      @keyframes cursorBlink {
+        0%, 49%   { opacity: 1; }
+        50%, 100% { opacity: 0; }
+      }
+    </style>
+  </defs>
+
+  
+  <rect x="1" y="1" width="818" height="388" rx="10" fill="#161821" stroke="#2a2e3f" stroke-width="1.5" />
+
+  
+  <path d="M 1 11 Q 1 1 11 1 L 809 1 Q 819 1 819 11 L 819 36 L 1 36 Z" fill="#1e212d" />
+  <line x1="1" y1="36" x2="819" y2="36" stroke="#2a2e3f" stroke-width="1" />
+
+  
+  <circle cx="22" cy="18.5" r="6" fill="#ff5f56" />
+  <circle cx="42" cy="18.5" r="6" fill="#ffbd2e" />
+  <circle cx="62" cy="18.5" r="6" fill="#27c93f" />
+
+  
+  <text x="410" y="23" class="title" fill="#7f849c" text-anchor="middle">aryan@arch: ~</text>
+
+  
+  <text x="28" y="64" class="mono" fill="#9ece6a" font-weight="700">$</text>
+
+  
+  <g class="mono" fill="#c0caf5">
+    <text x="45" y="64" class="s0"><tspan fill="#7dcfff" class="blink">█</tspan></text>
+    <text x="45" y="64" class="s1">n<tspan fill="#7dcfff">█</tspan></text>
+    <text x="45" y="64" class="s2">ne<tspan fill="#7dcfff">█</tspan></text>
+    <text x="45" y="64" class="s3">neo<tspan fill="#7dcfff">█</tspan></text>
+    <text x="45" y="64" class="s4">neof<tspan fill="#7dcfff">█</tspan></text>
+    <text x="45" y="64" class="s5">neofe<tspan fill="#7dcfff">█</tspan></text>
+    <text x="45" y="64" class="s6">neofet<tspan fill="#7dcfff">█</tspan></text>
+    <text x="45" y="64" class="s7">neofetc<tspan fill="#7dcfff">█</tspan></text>
+    <text x="45" y="64" class="s8">neofetch<tspan fill="#7dcfff">█</tspan></text>
+    <text x="45" y="64" class="cmd-final">neofetch</text>
+  </g>
+
+  
+  <g class="mono">
+    <text x="28" y="90" class="row r1" fill="#7dcfff" xml:space="preserve">                 -`</text>
+    <text x="28" y="106" class="row r2" fill="#7dcfff" xml:space="preserve">                .o+`</text>
+
+    <g class="row r3">
+      <text x="28" y="122" fill="#7dcfff" xml:space="preserve">               `ooo/</text>
+      <text x="375" y="122"><tspan fill="#1793d1" font-weight="700">aryan</tspan><tspan fill="#565f89">@</tspan><tspan fill="#7dcfff" font-weight="700">arch</tspan></text>
+    </g>
+
+    <g class="row r4">
+      <text x="28" y="138" fill="#7dcfff" xml:space="preserve">              `+oooo:</text>
+      <text x="375" y="138" fill="#414868">----------</text>
+    </g>
+
+    <g class="row r5">
+      <text x="28" y="154" fill="#7dcfff" xml:space="preserve">             `+oooooo:</text>
+      <text x="375" y="154" fill="#7dcfff">name</text>
+      <text x="460" y="154" fill="#c0caf5">Aryan Mehta</text>
+    </g>
+
+    <g class="row r6">
+      <text x="28" y="170" fill="#7dcfff" xml:space="preserve">             -+oooooo+:</text>
+      <text x="375" y="170" fill="#7dcfff">role</text>
+      <text x="460" y="170" fill="#c0caf5">CS undergrad, 3rd year · JIIT Noida</text>
+    </g>
+
+    <g class="row r7">
+      <text x="28" y="186" fill="#7dcfff" xml:space="preserve">           `/:-:++oooo+:</text>
+      <text x="375" y="186" fill="#7dcfff">focus</text>
+      <text x="460" y="186" fill="#c0caf5">C++ / systems / backend</text>
+    </g>
+
+    <g class="row r8">
+      <text x="28" y="202" fill="#7dcfff" xml:space="preserve">          `/++++/+++++++:</text>
+      <text x="375" y="202" fill="#7dcfff">editor</text>
+      <text x="460" y="202" fill="#c0caf5">Neovim</text>
+    </g>
+
+    <g class="row r9">
+      <text x="28" y="218" fill="#7dcfff" xml:space="preserve">         `/++++++++++++++:</text>
+      <text x="375" y="218" fill="#7dcfff">os</text>
+      <text x="460" y="218" fill="#c0caf5">Arch Linux</text>
+    </g>
+
+    <g class="row r10">
+      <text x="28" y="234" fill="#1793d1" xml:space="preserve">        `/+++ooooooooooooo/`</text>
+      <text x="375" y="234" fill="#7dcfff">hobby</text>
+      <text x="460" y="234" fill="#c0caf5">competitive programming</text>
+    </g>
+
+    <g class="row r11">
+      <text x="28" y="250" fill="#1793d1" xml:space="preserve">       ./ooosssso++osssssso+`</text>
+      <text x="375" y="250" fill="#7dcfff">status</text>
+      <text x="460" y="250" fill="#9ece6a">building things from scratch</text>
+    </g>
+
+    <text x="28" y="266" class="row r12" fill="#1793d1" xml:space="preserve">      .oossssso-````/ossssss+`</text>
+
+    <g class="row r13">
+      <text x="28" y="282" fill="#1793d1" xml:space="preserve">     -osssssso.      :ssssssso.</text>
+      <g transform="translate(375, 268)">
+        <rect x="0" y="0" width="22" height="16" fill="#414868" />
+        <rect x="22" y="0" width="22" height="16" fill="#f7768e" />
+        <rect x="44" y="0" width="22" height="16" fill="#9ece6a" />
+        <rect x="66" y="0" width="22" height="16" fill="#e0af68" />
+        <rect x="88" y="0" width="22" height="16" fill="#1793d1" />
+        <rect x="110" y="0" width="22" height="16" fill="#bb9af7" />
+        <rect x="132" y="0" width="22" height="16" fill="#7dcfff" />
+        <rect x="154" y="0" width="22" height="16" fill="#c0caf5" />
+      </g>
+    </g>
+
+    <text x="28" y="298" class="row r14" fill="#1793d1" xml:space="preserve">    :osssssss/        osssso+++.</text>
+    <text x="28" y="314" class="row r15" fill="#1793d1" xml:space="preserve">   /ossssssss/        +ssssooo/-</text>
+    <text x="28" y="330" class="row r16" fill="#1793d1" xml:space="preserve"> `/ossssso+/:-        -:/+osssso+-</text>
+    <text x="28" y="346" class="row r17" fill="#1793d1" xml:space="preserve">`+sso+:-`                 `.-/+oso:</text>
+  </g>
+
+  
+  <g class="end-prompt">
+    <text x="28" y="372" class="mono"><tspan fill="#9ece6a" font-weight="700">$</tspan> <tspan fill="#7dcfff" class="blink">█</tspan></text>
+  </g>
+</svg>
